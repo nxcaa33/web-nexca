@@ -1,0 +1,538 @@
+<!-- 
+  CUSTOMIZATION GUIDE - NEXA PORTFOLIO
+  Template ready-to-use dengan panduan customization lengkap
+-->
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customization Guide - Nexa Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #0a0e27 0%, #050812 100%);
+            color: #e0e9ff;
+            line-height: 1.8;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            color: #00d4ff;
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            text-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
+        }
+
+        .subtitle {
+            color: #7c3aed;
+            font-size: 1.1rem;
+            margin-bottom: 3rem;
+            font-weight: 300;
+        }
+
+        h2 {
+            color: #00d4ff;
+            font-size: 1.8rem;
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid rgba(0, 212, 255, 0.3);
+        }
+
+        .section {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(0, 212, 255, 0.2);
+            border-radius: 12px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .tip {
+            background: rgba(0, 212, 255, 0.1);
+            border-left: 4px solid #00d4ff;
+            padding: 1rem;
+            border-radius: 6px;
+            margin: 1.5rem 0;
+        }
+
+        .warning {
+            background: rgba(255, 0, 110, 0.1);
+            border-left: 4px solid #ff006e;
+            padding: 1rem;
+            border-radius: 6px;
+            margin: 1.5rem 0;
+        }
+
+        code {
+            background: rgba(0, 0, 0, 0.5);
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+            color: #00d4ff;
+            font-family: 'Courier New', monospace;
+        }
+
+        pre {
+            background: rgba(0, 0, 0, 0.7);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 4px solid #7c3aed;
+            overflow-x: auto;
+            margin: 1rem 0;
+        }
+
+        ul, ol {
+            margin-left: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+        }
+
+        table th, table td {
+            border: 1px solid rgba(0, 212, 255, 0.2);
+            padding: 0.8rem;
+            text-align: left;
+        }
+
+        table th {
+            background: rgba(0, 212, 255, 0.1);
+            color: #00d4ff;
+        }
+
+        .button-example {
+            display: inline-block;
+            padding: 0.8rem 1.5rem;
+            background: linear-gradient(135deg, #00d4ff, #7c3aed);
+            border: none;
+            border-radius: 8px;
+            color: #0a0e27;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin: 1rem 0;
+        }
+
+        .button-example:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 30px rgba(0, 212, 255, 0.4);
+        }
+
+        .color-palette {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+
+        .color-box {
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+            border: 2px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .color-name {
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .color-code {
+            font-size: 0.85rem;
+            color: rgba(224, 233, 255, 0.7);
+            font-family: 'Courier New', monospace;
+        }
+
+        footer {
+            margin-top: 4rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(0, 212, 255, 0.2);
+            text-align: center;
+            color: rgba(224, 233, 255, 0.6);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎨 Customization Guide</h1>
+        <p class="subtitle">Panduan lengkap customization Nexa Portfolio</p>
+
+        <!-- COLOR CUSTOMIZATION -->
+        <div class="section">
+            <h2>🎨 1. Mengubah Color Scheme</h2>
+            
+            <p>Edit <code>css/style.css</code> baris 8-16 untuk mengubah warna brand:</p>
+
+            <pre><code>:root {
+    --primary: #00d4ff;           /* Cyan/Blue - glow utama */
+    --primary-dark: #0099cc;      /* Darker blue */
+    --secondary: #7c3aed;         /* Purple - accent */
+    --accent: #ff006e;            /* Pink/Magenta - highlight */
+    --bg-dark: #0a0e27;           /* Dark background */
+    --bg-darker: #050812;         /* Darker background */
+    --text-light: #e0e9ff;        /* Light text */
+    --text-semi: rgba(224, 233, 255, 0.7);     /* Semi-transparent text */
+    --text-muted: rgba(224, 233, 255, 0.4);    /* Muted text */
+}</code></pre>
+
+            <div class="color-palette">
+                <div class="color-box" style="background: #00d4ff; color: #0a0e27;">
+                    <div class="color-name">Primary</div>
+                    <div class="color-code">#00d4ff</div>
+                </div>
+                <div class="color-box" style="background: #7c3aed; color: white;">
+                    <div class="color-name">Secondary</div>
+                    <div class="color-code">#7c3aed</div>
+                </div>
+                <div class="color-box" style="background: #ff006e; color: white;">
+                    <div class="color-name">Accent</div>
+                    <div class="color-code">#ff006e</div>
+                </div>
+                <div class="color-box" style="background: #0a0e27; border-color: #00d4ff;">
+                    <div class="color-name">BG Dark</div>
+                    <div class="color-code">#0a0e27</div>
+                </div>
+            </div>
+
+            <div class="tip">
+                <strong>💡 Tip:</strong> Gunakan tools seperti Coolors.co atau Color Hunt untuk menemukan color palette yang harmonis. Pastikan contrast ratio untuk accessibility (WCAG AA).
+            </div>
+        </div>
+
+        <!-- TEXT & TYPOGRAPHY -->
+        <div class="section">
+            <h2>📝 2. Typography & Font Customization</h2>
+
+            <h3>Mengubah Font Utama</h3>
+            <p>Edit baris 3 di <code>index.html</code>:</p>
+            <pre><code>&lt;!-- Current: Inter --&gt;
+&lt;link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"&gt;
+
+&lt;!-- Alternative fonts: --&gt;
+&lt;!-- Poppins --&gt;
+&lt;link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"&gt;
+
+&lt;!-- Outfit --&gt;
+&lt;link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet"&gt;
+
+&lt;!-- Sora --&gt;
+&lt;link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet"&gt;</code></pre>
+
+            <p>Kemudian update di <code>css/style.css</code> baris 34:</p>
+            <pre><code>body {
+    font-family: 'Poppins', sans-serif;  /* Change 'Inter' ke 'Poppins' atau font pilihan */
+}</code></pre>
+
+            <div class="tip">
+                <strong>💡 Tip:</strong> Font yang ringan dan modern cocok untuk portfolio developer. Hindari serif font untuk web app modern.
+            </div>
+        </div>
+
+        <!-- CONTENT CUSTOMIZATION -->
+        <div class="section">
+            <h2>📄 3. Mengubah Content</h2>
+
+            <h3>Hero Section</h3>
+            <pre><code>&lt;h1 class="hero-title"&gt;
+    Hi, I'm &lt;span class="gradient-text"&gt;Nama Anda&lt;/span&gt;
+&lt;/h1&gt;
+&lt;p class="hero-subtitle"&gt;Subtitle atau job title Anda&lt;/p&gt;</code></pre>
+
+            <h3>About Section</h3>
+            <pre><code>&lt;p class="about-text"&gt;
+    Tuliskan bio/deskripsi singkat tentang Anda di sini.
+    Fokus pada achievement, expertise, dan passion Anda.
+&lt;/p&gt;</code></pre>
+
+            <h3>Mengubah Skill Items</h3>
+            <p>Edit dalam grid-skill section, replace names dan icons:</p>
+            <pre><code>&lt;div class="skill-item"&gt;
+    &lt;i class="ph-light ph-code"&gt;&lt;/i&gt;  &lt;!-- Ganti icon --&gt;
+    &lt;span&gt;HTML/CSS&lt;/span&gt;             &lt;!-- Ganti nama skill --&gt;
+&lt;/div&gt;</code></pre>
+
+            <div class="tip">
+                <strong>💡 Phosphor Icons:</strong> Lihat icon list di <a href="https://phosphoricons.com" style="color: #00d4ff;">phosphoricons.com</a>. Replace class dengan <code>ph-[icon-name]</code>.
+            </div>
+        </div>
+
+        <!-- PROJECT CUSTOMIZATION -->
+        <div class="section">
+            <h2>🎯 4. Menambah/Mengubah Project</h2>
+
+            <h3>Template Project Card:</h3>
+            <pre><code>&lt;div class="project-card"&gt;
+    &lt;div class="project-image"&gt;
+        &lt;img src="assets/images/project-X.jpg" alt="Project Name"&gt;
+        &lt;div class="project-overlay"&gt;
+            &lt;h3&gt;Project Name&lt;/h3&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class="project-info"&gt;
+        &lt;h3&gt;Project Title&lt;/h3&gt;
+        &lt;p&gt;Short description of your project...&lt;/p&gt;
+        &lt;div class="tech-stack"&gt;
+            &lt;span class="tech-tag"&gt;React&lt;/span&gt;
+            &lt;span class="tech-tag"&gt;Node.js&lt;/span&gt;
+        &lt;/div&gt;
+        &lt;a href="https://project-link.com" class="project-cta"&gt;
+            View Project &lt;i class="ph-light ph-arrow-right"&gt;&lt;/i&gt;
+        &lt;/a&gt;
+    &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+
+            <h3>Update Project Images:</h3>
+            <ol>
+                <li>Replace gambar di <code>assets/images/project-X.jpg</code></li>
+                <li>Rekomendasi ukuran: 400x300px, max 200KB</li>
+                <li>Gunakan format WebP untuk performa lebih baik</li>
+            </ol>
+
+            <div class="warning">
+                <strong>⚠️ Penting:</strong> Jangan menghapus semua project cards. Minimal 3 cards untuk visual balance. Bisa duplikat dan ubah content-nya.
+            </div>
+        </div>
+
+        <!-- SPLINE CUSTOMIZATION -->
+        <div class="section">
+            <h2>🎨 5. Mengubah Spline 3D Object</h2>
+
+            <p>Saat ini menggunakan Spline Orb model. Untuk menggunakan model Anda sendiri:</p>
+
+            <ol>
+                <li>Buat/import 3D model di <a href="https://spline.design" style="color: #00d4ff;">spline.design</a></li>
+                <li>Customize design dan animations</li>
+                <li>Publish dan dapatkan embed link</li>
+                <li>Replace URL di <code>index.html</code>:</li>
+            </ol>
+
+            <pre><code>&lt;div class="hero-spline"&gt;
+    &lt;iframe src='YOUR_NEW_SPLINE_URL_HERE' 
+            frameborder='0' 
+            width='100%' 
+            height='100%'&gt;
+    &lt;/iframe&gt;
+&lt;/div&gt;</code></pre>
+
+            <div class="tip">
+                <strong>💡 Tip:</strong> Gunakan 3D objects yang relate dengan portfolio Anda (laptop, code symbols, etc). Pastikan performance OK untuk mobile.
+            </div>
+        </div>
+
+        <!-- CONTACT INFO -->
+        <div class="section">
+            <h2>📧 6. Update Contact Information</h2>
+
+            <h3>Email & Social Links:</h3>
+            <pre><code>&lt;!-- Baris yang perlu diubah: --&gt;
+
+&lt;!-- Email link --&gt;
+&lt;p&gt;&lt;strong&gt;Email:&lt;/strong&gt; your-email@example.com&lt;/p&gt;
+
+&lt;!-- Contact form action --&gt;
+&lt;form class="contact-form" id="contactForm"&gt;
+    &lt;!-- Form akan menampilkan "Sent!" tapi belum integrate dengan backend --&gt;
+&lt;/form&gt;
+
+&lt;!-- Social media links --&gt;
+&lt;a href="https://github.com/your-username" class="social-icon" title="GitHub"&gt;
+    &lt;i class="ph-light ph-github-logo"&gt;&lt;/i&gt;
+&lt;/a&gt;
+&lt;a href="https://linkedin.com/in/your-profile" class="social-icon" title="LinkedIn"&gt;
+    &lt;i class="ph-light ph-linkedin-logo"&gt;&lt;/i&gt;
+&lt;/a&gt;</code></pre>
+
+            <div class="warning">
+                <strong>⚠️ Form Backend Integration:</strong> Form saat ini hanya menampilkan feedback "Sent!". Untuk integrasi real, gunakan:
+                <ul style="margin-left: 1.5rem;">
+                    <li>Formspree.io (gratis, simple)</li>
+                    <li>Mailchimp (email marketing)</li>
+                    <li>Backend API Anda sendiri</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- ANIMATION CUSTOMIZATION -->
+        <div class="section">
+            <h2>✨ 7. Mengubah Animasi</h2>
+
+            <h3>Preloader Duration:</h3>
+            <pre><code>// Di js/main.js, ubah duration di initPreloader():
+gsap.to(progressBar, {
+    width: '100%',
+    duration: 2,    // &lt;-- Change ini (dalam detik)
+    ease: 'power2.inOut',
+})</code></pre>
+
+            <h3>Hero Title Animation Speed:</h3>
+            <pre><code>// Di js/main.js, ubah duration di animateHeroSection():
+timeline.from('.hero-title', {
+    opacity: 0,
+    y: 50,
+    duration: 0.8,  // &lt;-- Change ini untuk lebih cepat/lambat
+    ease: 'power2.out',
+})</code></pre>
+
+            <h3>Scroll Animation Trigger:</h3>
+            <pre><code>// Di js/main.js, ubah start position:
+scrollTrigger: {
+    trigger: '.about',
+    scroller: '[data-scroll-container]',
+    start: 'top 60%',  // &lt;-- 'top 80%' = lebih lama sebelum trigger
+}
+</code></pre>
+
+            <div class="tip">
+                <strong>💡 GSAP Easing Functions:</strong> 
+                <code>power1</code>, <code>power2</code>, <code>power3</code> (lebih cepat)
+                <code>sine</code> (smooth), <code>back</code> (bounce), <code>elastic</code> (spring)
+                Suffix: <code>.in</code>, <code>.out</code>, <code>.inOut</code>
+            </div>
+        </div>
+
+        <!-- RESPONSIVE CUSTOMIZATION -->
+        <div class="section">
+            <h2>📱 8. Responsive Design Tweaks</h2>
+
+            <p>Breakpoints sudah ter-set di <code>css/style.css</code> untuk responsive design:</p>
+
+            <table>
+                <tr>
+                    <th>Breakpoint</th>
+                    <th>Ukuran</th>
+                    <th>Device</th>
+                </tr>
+                <tr>
+                    <td>Desktop</td>
+                    <td>&gt; 1024px</td>
+                    <td>Laptop, Desktop</td>
+                </tr>
+                <tr>
+                    <td>Tablet</td>
+                    <td>768px - 1024px</td>
+                    <td>iPad, Android Tablet</td>
+                </tr>
+                <tr>
+                    <td>Mobile</td>
+                    <td>480px - 768px</td>
+                    <td>iPhone, Android Phone</td>
+                </tr>
+                <tr>
+                    <td>Small Mobile</td>
+                    <td>&lt; 480px</td>
+                    <td>Old phones, small screens</td>
+                </tr>
+            </table>
+
+            <p>Untuk customize breakpoints, edit section <code>@media</code> di akhir <code>css/style.css</code>.</p>
+        </div>
+
+        <!-- PERFORMANCE TIPS -->
+        <div class="section">
+            <h2>⚡ 9. Performance Optimization</h2>
+
+            <h3>Image Optimization:</h3>
+            <ul>
+                <li>Gunakan format WebP untuk modern browsers (+ PNG fallback)</li>
+                <li>Compress images di TinyPNG.com atau ImageOptim</li>
+                <li>Ukuran ideal: Project (400x300), Profile (400x400)</li>
+                <li>File size: max 100KB per image</li>
+            </ul>
+
+            <h3>Code Minification (Optional):</h3>
+            <ul>
+                <li>Use tools seperti UglifyJS untuk minify JavaScript</li>
+                <li>Use CSSNano untuk minify CSS</li>
+                <li>Benefit: Reduce file size 30-50%</li>
+            </ul>
+
+            <h3>Caching Headers:</h3>
+            <p>Jika hosting di .htaccess compatible server:</p>
+            <pre><code>&lt;IfModule mod_expires.c&gt;
+    ExpiresActive On
+    ExpiresByType image/jpeg "access plus 1 year"
+    ExpiresByType text/css "access plus 1 month"
+    ExpiresByType application/javascript "access plus 1 month"
+&lt;/IfModule&gt;</code></pre>
+        </div>
+
+        <!-- COMMON ISSUES -->
+        <div class="section">
+            <h2>🐛 10. Common Customization Issues & Solutions</h2>
+
+            <h3>❌ "Animasi tidak smooth di mobile"</h3>
+            <p>✅ Normal di localhost. Reduce stagger duration atau disable beberapa animations untuk mobile dengan:</p>
+            <pre><code>@media (max-width: 768px) {
+    /* Disable complex animations */
+    .glow-orb { display: none; }
+    /* Reduce stagger */
+    .skill-item { /* remove stagger */ }
+}</code></pre>
+
+            <h3>❌ "Layout messed up di tablet"</h3>
+            <p>✅ Edit breakpoint di <code>css/style.css</code> line 1100+. Adjust grid-template-columns dan gaps.</p>
+
+            <h3>❌ "Font tidak loading"</h3>
+            <p>✅ Check internet connection. Fonts dari Google Fonts perlu koneksi online. Fallback fonts sudah include di CSS.</p>
+
+            <h3>❌ "Spline iframe tidak responsive"</h3>
+            <p>✅ Wrapnya sudah responsive. Jika masih issue, update Spline settings untuk fluid aspect ratio.</p>
+        </div>
+
+        <!-- DEPLOYMENT NOTES -->
+        <div class="section">
+            <h2>🚀 11. Pre-Deployment Checklist</h2>
+
+            <p>Sebelum upload ke server, pastikan sudah:</p>
+
+            <ul>
+                <li>✅ Update semua personal info (email, social links, location)</li>
+                <li>✅ Replace semua placeholder images dengan image asli</li>
+                <li>✅ Test semua links (internal dan external)</li>
+                <li>✅ Test form submission (integrate backend jika perlu)</li>
+                <li>✅ Test di Chrome, Firefox, Safari (minimal)</li>
+                <li>✅ Test di iPhone dan Android</li>
+                <li>✅ Run Lighthouse audit (target: 90+)</li>
+                <li>✅ Check console (DevTools) untuk errors</li>
+                <li>✅ Optimize images (compress dan resize)</li>
+                <li>✅ Add meta tags untuk SEO</li>
+            </ul>
+
+            <div class="tip">
+                <strong>💡 Deployment Options:</strong>
+                <ul style="margin-left: 1.5rem;">
+                    <li>Vercel - Best performance, easy setup</li>
+                    <li>Netlify - Great DX, form handling included</li>
+                    <li>GitHub Pages - Free, good for simple sites</li>
+                    <li>Your own server/hosting - Full control</li>
+                </ul>
+            </div>
+        </div>
+
+        <footer>
+            <p>Created with ❤️ using GSAP, Locomotive Scroll, and Spline 3D</p>
+            <p>Last Updated: December 2025</p>
+        </footer>
+    </div>
+</body>
+</html>

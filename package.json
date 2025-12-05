@@ -1,0 +1,28 @@
+{
+  "name": "nexa-portfolio",
+  "version": "1.0.0",
+  "description": "Futuristic 3D Portfolio Website for Web Developer",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "build": "echo 'Ready for production'",
+    "deploy": "echo 'Upload to your hosting provider'"
+  },
+  "keywords": [
+    "portfolio",
+    "web-developer",
+    "3d",
+    "gsap",
+    "locomotive-scroll",
+    "spline"
+  ],
+  "author": "Nexa Developer",
+  "license": "MIT",
+  "devDependencies": {
+    "gsap": "^3.12.2",
+    "locomotive-scroll": "^5.0.0-alpha"
+  },
+  "dependencies": {
+    "phosphor-icons": "^2.0.2"
+  }
+}

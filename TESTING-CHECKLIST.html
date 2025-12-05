@@ -1,0 +1,670 @@
+<!-- 
+  TESTING CHECKLIST - NEXA PORTFOLIO
+  Gunakan file ini untuk QA sebelum deploy
+-->
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testing Checklist - Nexa Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #0a0e27 0%, #050812 100%);
+            color: #e0e9ff;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        h1 {
+            color: #00d4ff;
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        h2 {
+            color: #00d4ff;
+            font-size: 1.4rem;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid rgba(0, 212, 255, 0.3);
+        }
+
+        .section {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(0, 212, 255, 0.2);
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .checklist {
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+        }
+
+        .item {
+            display: flex;
+            gap: 1rem;
+            padding: 0.8rem;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 6px;
+            border-left: 3px solid #7c3aed;
+        }
+
+        .item input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+            accent-color: #00d4ff;
+            flex-shrink: 0;
+            margin-top: 0.2rem;
+        }
+
+        .item label {
+            cursor: pointer;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 0.3rem;
+        }
+
+        .item-title {
+            color: #e0e9ff;
+            font-weight: 500;
+        }
+
+        .item-desc {
+            color: rgba(224, 233, 255, 0.6);
+            font-size: 0.9rem;
+        }
+
+        .tip {
+            background: rgba(0, 212, 255, 0.1);
+            border-left: 4px solid #00d4ff;
+            padding: 1rem;
+            border-radius: 6px;
+            margin-top: 1rem;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(0, 212, 255, 0.2);
+            color: rgba(224, 233, 255, 0.6);
+            font-size: 0.9rem;
+        }
+
+        .status-summary {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .status-card {
+            background: rgba(0, 212, 255, 0.1);
+            border: 1px solid rgba(0, 212, 255, 0.2);
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .status-number {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #00d4ff;
+        }
+
+        .status-label {
+            color: rgba(224, 233, 255, 0.7);
+            font-size: 0.85rem;
+            margin-top: 0.5rem;
+        }
+
+        code {
+            background: rgba(0, 0, 0, 0.5);
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+            color: #00d4ff;
+            font-family: monospace;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>✅ Testing Checklist - Nexa Portfolio</h1>
+            <p style="color: #7c3aed; margin-top: 0.5rem;">QA checklist sebelum production deployment</p>
+        </header>
+
+        <!-- STATUS SUMMARY -->
+        <div class="status-summary">
+            <div class="status-card">
+                <div class="status-number" id="totalChecked">0</div>
+                <div class="status-label">Checked</div>
+            </div>
+            <div class="status-card">
+                <div class="status-number" id="totalItems">0</div>
+                <div class="status-label">Total Items</div>
+            </div>
+            <div class="status-card">
+                <div class="status-number" id="percentComplete">0%</div>
+                <div class="status-label">Complete</div>
+            </div>
+        </div>
+
+        <!-- FUNCTIONALITY TESTING -->
+        <div class="section">
+            <h2>🔧 Functionality Testing</h2>
+            <div class="checklist" id="functionalityChecklist">
+                <div class="item">
+                    <input type="checkbox" id="preloader">
+                    <label for="preloader">
+                        <span class="item-title">Preloader Animation</span>
+                        <span class="item-desc">Check if preloader runs on first load, progress bar fills, then fades out</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="scrolling">
+                    <label for="scrolling">
+                        <span class="item-title">Smooth Scrolling</span>
+                        <span class="item-desc">Scroll dengan smooth, tanpa jarring atau stuttering</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="navbar">
+                    <label for="navbar">
+                        <span class="item-title">Navbar Navigation</span>
+                        <span class="item-desc">Click navbar links smooth scroll ke correct sections</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="hamburger">
+                    <label for="hamburger">
+                        <span class="item-title">Mobile Hamburger Menu</span>
+                        <span class="item-desc">Menu icon toggles, fullscreen tray opens/closes properly</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="buttons">
+                    <label for="buttons">
+                        <span class="item-title">Button Interactivity</span>
+                        <span class="item-desc">All buttons (CTA, Hire Me, Submit) respond to click dan hover</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="form">
+                    <label for="form">
+                        <span class="item-title">Contact Form</span>
+                        <span class="item-desc">Form inputs fokus state bekerja, submit button respond</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="links">
+                    <label for="links">
+                        <span class="item-title">External Links</span>
+                        <span class="item-desc">Social links dan email links bekerja dengan baik</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="spline">
+                    <label for="spline">
+                        <span class="item-title">Spline 3D Object</span>
+                        <span class="item-desc">3D object loading di hero section, responsive dengan window</span>
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <!-- ANIMATION TESTING -->
+        <div class="section">
+            <h2>✨ Animation Testing</h2>
+            <div class="checklist" id="animationChecklist">
+                <div class="item">
+                    <input type="checkbox" id="heroAnimations">
+                    <label for="heroAnimations">
+                        <span class="item-title">Hero Section Animations</span>
+                        <span class="item-desc">Headline fade-in, subtitle appear, CTA button pulse smooth</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="scrollAnimations">
+                    <label for="scrollAnimations">
+                        <span class="item-title">Scroll-Based Animations</span>
+                        <span class="item-desc">Sections fade/slide in saat scroll, tidak terjadi tiba-tiba</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="hoverEffects">
+                    <label for="hoverEffects">
+                        <span class="item-title">Hover Effects</span>
+                        <span class="item-desc">Project cards lift, buttons glow, icons scale - semua smooth</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="floatingElements">
+                    <label for="floatingElements">
+                        <span class="item-title">Floating Elements</span>
+                        <span class="item-desc">Orb melayang smooth, tidak tersentak-sentak</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="staggerAnimations">
+                    <label for="staggerAnimations">
+                        <span class="item-title">Stagger Animations</span>
+                        <span class="item-desc">Skill items & projects muncul satu per satu dengan delay</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="glowEffects">
+                    <label for="glowEffects">
+                        <span class="item-title">Glow Effects</span>
+                        <span class="item-desc">Neon glow pada buttons, icons, cards visible & smooth</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="parallaxEffect">
+                    <label for="parallaxEffect">
+                        <span class="item-title">Parallax Effects</span>
+                        <span class="item-desc">Background elements move at different speed saat scroll</span>
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <!-- RESPONSIVENESS TESTING -->
+        <div class="section">
+            <h2>📱 Responsiveness Testing</h2>
+            <div class="checklist" id="responsivenessChecklist">
+                <div class="item">
+                    <input type="checkbox" id="desktop">
+                    <label for="desktop">
+                        <span class="item-title">Desktop (1920x1080)</span>
+                        <span class="item-desc">Layout full width, all sections visible dengan baik</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="laptop">
+                    <label for="laptop">
+                        <span class="item-title">Laptop (1366x768)</span>
+                        <span class="item-desc">No overflow, proper spacing, readable text</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="tablet">
+                    <label for="tablet">
+                        <span class="item-title">Tablet (768x1024)</span>
+                        <span class="item-desc">Grid menyesuaikan, hamburger menu tidak muncul, layout vertical</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="mobileHorizontal">
+                    <label for="mobileHorizontal">
+                        <span class="item-title">Mobile Horizontal (568x320)</span>
+                        <span class="item-desc">Content readable tanpa horizontal scroll</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="mobileVertical">
+                    <label for="mobileVertical">
+                        <span class="item-title">Mobile Vertical (375x667)</span>
+                        <span class="item-desc">Hamburger menu active, sections stack properly, text readable</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="smallMobile">
+                    <label for="smallMobile">
+                        <span class="item-title">Small Mobile (320x568)</span>
+                        <span class="item-desc">Everything readable, no overlapping text, proper spacing</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="imageResponsive">
+                    <label for="imageResponsive">
+                        <span class="item-title">Image Responsiveness</span>
+                        <span class="item-desc">Profile & project images scale properly, tidak distorted</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="typographyResponsive">
+                    <label for="typographyResponsive">
+                        <span class="item-title">Typography Scaling</span>
+                        <span class="item-desc">Font sizes adjust dengan screen size, tetap readable</span>
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <!-- BROWSER COMPATIBILITY -->
+        <div class="section">
+            <h2>🌐 Browser Compatibility</h2>
+            <div class="checklist" id="browserChecklist">
+                <div class="item">
+                    <input type="checkbox" id="chrome">
+                    <label for="chrome">
+                        <span class="item-title">Google Chrome (Latest)</span>
+                        <span class="item-desc">Semua features bekerja, animations smooth, no console errors</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="firefox">
+                    <label for="firefox">
+                        <span class="item-title">Mozilla Firefox (Latest)</span>
+                        <span class="item-desc">Layout correct, animations berjalan, scrolling smooth</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="safari">
+                    <label for="safari">
+                        <span class="item-title">Apple Safari (Latest)</span>
+                        <span class="item-desc">Gradients render correctly, animations smooth, responsive OK</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="edge">
+                    <label for="edge">
+                        <span class="item-title">Microsoft Edge (Latest)</span>
+                        <span class="item-desc">Same as Chrome, all features working properly</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="mobileChrome">
+                    <label for="mobileChrome">
+                        <span class="item-title">Mobile Chrome (Android)</span>
+                        <span class="item-desc">Layout responsive, touch interactions responsive, smooth scrolling</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="mobileSafari">
+                    <label for="mobileSafari">
+                        <span class="item-title">Mobile Safari (iOS)</span>
+                        <span class="item-desc">Layout responsive, no layout issues, animations smooth</span>
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <!-- PERFORMANCE TESTING -->
+        <div class="section">
+            <h2>⚡ Performance Testing</h2>
+            <div class="checklist" id="performanceChecklist">
+                <div class="item">
+                    <input type="checkbox" id="lighthouse">
+                    <label for="lighthouse">
+                        <span class="item-title">Lighthouse Score</span>
+                        <span class="item-desc">Run Lighthouse audit (DevTools > Lighthouse), target 90+</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="coreWebVitals">
+                    <label for="coreWebVitals">
+                        <span class="item-title">Core Web Vitals</span>
+                        <span class="item-desc">LCP < 2.5s, FID < 100ms, CLS < 0.1 (check PageSpeed Insights)</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="loadTime">
+                    <label for="loadTime">
+                        <span class="item-title">Page Load Time</span>
+                        <span class="item-desc">Website load dalam < 3 detik (check Network tab)</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="animationPerf">
+                    <label for="animationPerf">
+                        <span class="item-title">Animation Performance</span>
+                        <span class="item-desc">Animations smooth 60fps, tidak ada frame drops (check Performance tab)</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="imageOptimization">
+                    <label for="imageOptimization">
+                        <span class="item-title">Image Optimization</span>
+                        <span class="item-desc">Images compressed, < 100KB per image, appropriate dimensions</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="slowNetwork">
+                    <label for="slowNetwork">
+                        <span class="item-title">Slow Network Test</span>
+                        <span class="item-desc">Throttle ke 3G (DevTools), website tetap usable dan tidak frozen</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="caching">
+                    <label for="caching">
+                        <span class="item-title">Browser Caching</span>
+                        <span class="item-desc">Second visit faster due to caching (check Network tab)</span>
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <!-- CONTENT TESTING -->
+        <div class="section">
+            <h2>📝 Content & SEO Testing</h2>
+            <div class="checklist" id="contentChecklist">
+                <div class="item">
+                    <input type="checkbox" id="allContent">
+                    <label for="allContent">
+                        <span class="item-title">All Content Updated</span>
+                        <span class="item-desc">Nama, bio, projects, contact info - semua sudah diupdate</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="noPlaceholders">
+                    <label for="noPlaceholders">
+                        <span class="item-title">No Placeholder Text</span>
+                        <span class="item-desc">Semua placeholder text sudah diganti dengan content asli</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="metaTags">
+                    <label for="metaTags">
+                        <span class="item-title">Meta Tags</span>
+                        <span class="item-desc">Title, description, keywords, OG tags sudah diupdate</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="noDeadLinks">
+                    <label for="noDeadLinks">
+                        <span class="item-title">No Dead Links</span>
+                        <span class="item-desc">Check semua internal dan external links bekerja (use Checker tools)</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="spelling">
+                    <label for="spelling">
+                        <span class="item-title">Spelling & Grammar</span>
+                        <span class="item-desc">Semua text bebas typo dan grammatical errors</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="h1Tags">
+                    <label for="h1Tags">
+                        <span class="item-title">Proper Heading Structure</span>
+                        <span class="item-desc">H1, H2, H3 tags used correctly untuk SEO</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="imageAlt">
+                    <label for="imageAlt">
+                        <span class="item-title">Image Alt Text</span>
+                        <span class="item-desc">Semua images punya descriptive alt text untuk accessibility</span>
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECURITY & ACCESSIBILITY -->
+        <div class="section">
+            <h2>🔒 Security & Accessibility</h2>
+            <div class="checklist" id="securityChecklist">
+                <div class="item">
+                    <input type="checkbox" id="noConsoleErrors">
+                    <label for="noConsoleErrors">
+                        <span class="item-title">No Console Errors</span>
+                        <span class="item-desc">Open DevTools Console, no red errors or warnings</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="https">
+                    <label for="https">
+                        <span class="item-title">HTTPS/SSL (Production)</span>
+                        <span class="item-desc">Production URL punya SSL certificate, https:// lock icon</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="noSensitiveInfo">
+                    <label for="noSensitiveInfo">
+                        <span class="item-title">No Sensitive Info in Code</span>
+                        <span class="item-desc">Check tidak ada API keys, passwords, atau sensitive data exposed</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="keyboardNav">
+                    <label for="keyboardNav">
+                        <span class="item-title">Keyboard Navigation</span>
+                        <span class="item-desc">Tab key navigate through all interactive elements</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="focusIndicators">
+                    <label for="focusIndicators">
+                        <span class="item-title">Focus Indicators</span>
+                        <span class="item-desc">Keyboard focus clearly visible pada buttons & links</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="colorContrast">
+                    <label for="colorContrast">
+                        <span class="item-title">Color Contrast</span>
+                        <span class="item-desc">Text vs background contrast sufficient (WCAG AA: 4.5:1)</span>
+                    </label>
+                </div>
+
+                <div class="item">
+                    <input type="checkbox" id="screenReaderTest">
+                    <label for="screenReaderTest">
+                        <span class="item-title">Screen Reader Test (Optional)</span>
+                        <span class="item-desc">Test dengan screen reader (NVDA, JAWS, atau built-in OS reader)</span>
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <div class="tip">
+            <strong>💡 Testing Tips:</strong>
+            <ul style="margin-left: 1.5rem; margin-top: 0.8rem;">
+                <li>Open DevTools (F12) untuk check console, network, performance</li>
+                <li>Gunakan DevTools Device Emulation untuk test berbagai screen sizes</li>
+                <li>Test di actual devices jika possible (real phone/tablet)</li>
+                <li>Use tools: Lighthouse, PageSpeed Insights, WebAIM contrast checker</li>
+                <li>Test berkali-kali di different conditions (fresh load, cached, slow network)</li>
+            </ul>
+        </div>
+
+        <footer>
+            <p>Testing Checklist untuk Nexa Portfolio - December 2025</p>
+            <p style="margin-top: 1rem; font-size: 0.85rem;">
+                Jangan lupa save checklist ini setelah semua items di-check sebelum production deployment!
+            </p>
+        </footer>
+    </div>
+
+    <script>
+        // Update status summary
+        function updateStatus() {
+            const allCheckboxes = document.querySelectorAll('input[type="checkbox"]');
+            const checkedCount = Array.from(allCheckboxes).filter(cb => cb.checked).length;
+            const totalCount = allCheckboxes.length;
+            const percentage = Math.round((checkedCount / totalCount) * 100);
+
+            document.getElementById('totalChecked').textContent = checkedCount;
+            document.getElementById('totalItems').textContent = totalCount;
+            document.getElementById('percentComplete').textContent = percentage + '%';
+
+            // Save to localStorage
+            localStorage.setItem('testingChecklist', JSON.stringify({
+                checked: checkedCount,
+                total: totalCount,
+                percentage: percentage,
+                timestamp: new Date().toISOString()
+            }));
+        }
+
+        // Initialize
+        document.querySelectorAll('input[type="checkbox"]').forEach(checkbox => {
+            checkbox.addEventListener('change', updateStatus);
+        });
+
+        // Load saved progress
+        window.addEventListener('DOMContentLoaded', () => {
+            updateStatus();
+        });
+    </script>
+</body>
+</html>

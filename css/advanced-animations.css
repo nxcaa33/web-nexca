@@ -1,0 +1,105 @@
+/* ================================
+   CUSTOM CURSOR STYLES (OPTIONAL)
+   ================================ */
+
+.custom-cursor {
+    position: fixed;
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--primary);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 9999;
+    background: radial-gradient(circle, rgba(0, 212, 255, 0.3) 0%, transparent 70%);
+    box-shadow: 0 0 10px var(--primary);
+}
+
+.custom-cursor::after {
+    content: '';
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: var(--primary);
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* ================================
+   GLITCH EFFECT STYLES
+   ================================ */
+
+[data-glitch] {
+    position: relative;
+    cursor: pointer;
+}
+
+[data-glitch] span {
+    display: inline-block;
+    will-change: transform;
+}
+
+/* ================================
+   REVEAL TEXT ANIMATION STYLES
+   ================================ */
+
+[data-reveal-text] span {
+    display: inline-block;
+    will-change: opacity, transform;
+}
+
+/* ================================
+   3D CARD STYLES
+   ================================ */
+
+[data-3d-rotate] {
+    transition: transform 0.1s ease-out;
+    transform-style: preserve-3d;
+}
+
+/* ================================
+   MAGNETIC BUTTON STYLES
+   ================================ */
+
+[data-magnetic] {
+    position: relative;
+    will-change: transform;
+}
+
+[data-magnetic]::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at center, rgba(255, 255, 255, 0.1), transparent);
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+[data-magnetic]:hover::before {
+    opacity: 1;
+}
+
+/* ================================
+   IN-VIEW ANIMATION CLASS
+   ================================ */
+
+[data-observe] {
+    opacity: 0;
+    transition: opacity 0.6s ease-out;
+}
+
+[data-observe].in-view {
+    opacity: 1;
+}
+
+/* ================================
+   SCROLL VELOCITY SKEW STYLES
+   ================================ */
+
+main {
+    will-change: transform;
+}

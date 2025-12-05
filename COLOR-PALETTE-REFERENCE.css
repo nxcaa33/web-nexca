@@ -1,0 +1,279 @@
+/**
+ * COLOR PALETTE REFERENCE - NEXA PORTFOLIO
+ * 
+ * Default color scheme yang sudah digunakan.
+ * Gunakan file ini sebagai referensi untuk customize warna.
+ */
+
+/* ================================
+   CURRENT COLOR PALETTE (DEFAULT)
+   ================================ */
+
+:root {
+    /* PRIMARY COLORS */
+    --primary: #00d4ff;              /* Cyan/Blue - Main accent, glow effects */
+    --primary-dark: #0099cc;         /* Darker blue - Hover states */
+    
+    /* SECONDARY & ACCENT */
+    --secondary: #7c3aed;            /* Purple - Secondary accent, borders */
+    --accent: #ff006e;               /* Pink/Magenta - Highlight, CTA hover */
+    
+    /* BACKGROUND */
+    --bg-dark: #0a0e27;              /* Primary dark background */
+    --bg-darker: #050812;            /* Darker background for gradients */
+    
+    /* TEXT COLORS */
+    --text-light: #e0e9ff;           /* Main text color */
+    --text-semi: rgba(224, 233, 255, 0.7);      /* Semi-transparent text */
+    --text-muted: rgba(224, 233, 255, 0.4);     /* Muted/secondary text */
+    
+    /* GLASS EFFECT */
+    --glass-bg: rgba(255, 255, 255, 0.05);      /* Glass background */
+    --glass-border: rgba(255, 255, 255, 0.1);   /* Glass border */
+    
+    /* GLOW EFFECTS */
+    --glow-blue: 0 0 20px rgba(0, 212, 255, 0.3);        /* Blue glow */
+    --glow-purple: 0 0 20px rgba(124, 58, 237, 0.3);     /* Purple glow */
+    --glow-pink: 0 0 20px rgba(255, 0, 110, 0.3);        /* Pink glow */
+}
+
+/* ================================
+   ALTERNATIVE COLOR PALETTES
+   ================================ */
+
+/* 1. CYBERPUNK (Dark & Neon) */
+/*
+--primary: #00ff88;              Neon green
+--secondary: #ff006d;            Hot pink
+--accent: #00d4ff;               Cyan
+--bg-dark: #0a0a0a;              Very dark
+--text-light: #00ff88;            Neon green text
+*/
+
+/* 2. OCEAN BLUE (Cool & Calm) */
+/*
+--primary: #0066ff;              Electric blue
+--secondary: #00d9ff;            Cyan
+--accent: #6600ff;               Deep purple
+--bg-dark: #000a1f;              Deep ocean blue
+--text-light: #e0f2ff;            Light ice blue
+*/
+
+/* 3. SUNSET ORANGE (Warm) */
+/*
+--primary: #ff6b00;              Bright orange
+--secondary: #ff00ff;            Magenta
+--accent: #ffaa00;               Golden
+--bg-dark: #1a0d00;              Dark brown
+--text-light: #ffe6d5;            Warm beige
+*/
+
+/* 4. FOREST GREEN (Nature) */
+/*
+--primary: #00d97f;              Green
+--secondary: #00ff88;            Lime
+--accent: #ff5b00;               Orange
+--bg-dark: #0a1f1f;              Dark teal
+--text-light: #d5ffe6;            Light green
+*/
+
+/* 5. PURPLE DREAM (Violet) */
+/*
+--primary: #b000ff;              Violet
+--secondary: #7b00ff;            Deep purple
+--accent: #ff006b;               Hot pink
+--bg-dark: #1a0033;              Very dark purple
+--text-light: #e0b3ff;            Light purple
+*/
+
+/* 6. MINIMAL MONOCHROME (Professional) */
+/*
+--primary: #ffffff;              White
+--secondary: #cccccc;            Light gray
+--accent: #666666;               Dark gray
+--bg-dark: #1a1a1a;              Very dark gray
+--text-light: #f0f0f0;            Off-white
+*/
+
+/* 7. TEAL & GOLD (Luxury) */
+/*
+--primary: #00a896;              Teal
+--secondary: #d4af37;            Gold
+--accent: #ff006e;               Pink
+--bg-dark: #0a2a2a;              Dark teal background
+--text-light: #f0f0f0;            Light neutral
+*/
+
+/* 8. ELECTRIC PINK & PURPLE */
+/*
+--primary: #ff006b;              Hot pink
+--secondary: #b000ff;            Violet
+--accent: #00d4ff;               Cyan
+--bg-dark: #2a0033;              Dark purple
+--text-light: #ffccff;            Light pink
+*/
+
+/* ================================
+   HOW TO USE THESE PALETTES
+   ================================ */
+
+/*
+1. Choose a palette dari above
+
+2. Replace di css/style.css :root section dengan palette baru
+
+3. Contoh untuk mengubah ke "OCEAN BLUE":
+   
+   :root {
+       --primary: #0066ff;
+       --primary-dark: #0051cc;
+       --secondary: #00d9ff;
+       --accent: #6600ff;
+       --bg-dark: #000a1f;
+       --bg-darker: #000305;
+       --text-light: #e0f2ff;
+       --text-semi: rgba(224, 242, 255, 0.7);
+       --text-muted: rgba(224, 242, 255, 0.4);
+       --glass-bg: rgba(255, 255, 255, 0.05);
+       --glass-border: rgba(255, 255, 255, 0.1);
+       --glow-blue: 0 0 20px rgba(0, 102, 255, 0.3);
+       --glow-purple: 0 0 20px rgba(102, 0, 255, 0.3);
+       --glow-pink: 0 0 20px rgba(0, 217, 255, 0.3);
+   }
+
+4. Save & refresh browser
+
+5. Website akan langsung berubah warna!
+
+================================
+*/
+
+/* ================================
+   COLOR TOOLS & RESOURCES
+   ================================ */
+
+/*
+Tool Online untuk membantu:
+
+1. Coolors.co
+   - Generate color palettes
+   - Lock colors yang suka
+   - Export CSS variables
+
+2. Color Hunt (colorhunt.co)
+   - Browse trending palettes
+   - Community contributions
+   - Copy hex codes
+
+3. Chroma.js (chir.gumroad.com)
+   - Create harmonious colors
+   - Math-based color generation
+
+4. Tailwind Color Generator (uicolors.app)
+   - Generate shades of colors
+   - Copy Tailwind classes
+
+5. Material Design Color Tool (material.io/resources/color)
+   - Professional color palettes
+   - WCAG accessibility checker
+
+6. Adobe Color (color.adobe.com)
+   - Complementary colors
+   - Color accessibility
+   - Color harmony rules
+
+================================
+*/
+
+/* ================================
+   ACCESSIBILITY TIPS
+   ================================ */
+
+/*
+Saat customize colors, pastikan:
+
+1. CONTRAST RATIO
+   - Text vs Background: minimum 4.5:1 (WCAG AA)
+   - Large text: minimum 3:1
+   - Test dengan tools: webaim.org/resources/contrastchecker/
+
+2. COLOR BLINDNESS
+   - Jangan hanya rely pada color perbedaan
+   - Gunakan icons atau patterns juga
+   - Test dengan: color-oracle.org
+
+3. GLOW EFFECTS
+   - Keep text readable even dengan glow
+   - Test di different monitor brightness
+   - Reduce glow opacity pada dark colors
+
+4. DARK MODE
+   - Pastikan contrast sufficient
+   - Avoid pure black (#000000) - use dark gray (#0a0e27)
+   - Pastikan text color light enough
+
+================================
+*/
+
+/* ================================
+   QUICK CSS VARIABLE REFERENCE
+   ================================ */
+
+/*
+Jika ingin quick dark/light adjustment:
+
+INCREASE GLOW (lebih terang):
+.glow-blue { box-shadow: 0 0 30px rgba(0, 212, 255, 0.5); }
+
+DECREASE GLOW (lebih samar):
+.glow-blue { box-shadow: 0 0 10px rgba(0, 212, 255, 0.15); }
+
+INCREASE BACKGROUND BRIGHTNESS:
+--bg-dark: #151d40;  (lighter)
+--bg-darker: #0f1633; (lighter)
+
+SATURATE COLORS:
+--primary: #00ffff;  (more saturated)
+--secondary: #ff00ff; (more saturated)
+
+DESATURATE COLORS:
+--primary: #6ba9b5;  (less vibrant)
+--secondary: #a896b5; (less vibrant)
+
+*/
+
+/* ================================
+   TESTING COLORS IN BROWSER
+   ================================ */
+
+/*
+1. Open DevTools (F12)
+2. Go to Styles panel
+3. Find :root section
+4. Click color preview squares
+5. Try different colors real-time
+6. Copy paste values when happy
+
+Pro tip: 
+- Use colorpicker extension di Chrome untuk eyedropper
+- Take screenshot untuk compare different palettes
+- Test di dark/light room lighting
+
+*/
+
+/* ================================
+   FINAL TIPS
+   ================================ */
+
+/*
+- Limit color palette ke 3-4 warna utama
+- Gunakan tints & shades untuk variasi
+- Keep primary color untuk user focus (CTA buttons)
+- Secondary untuk accent elements
+- Background untuk contrast
+- Maintain readability always
+- Test final result di different devices
+
+Selamat customize! 🎨
+
+*/

@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexa - Web Developer</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.2/src/index.css">
+    
+    <!-- Locomotive Scroll CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@5.0.0-alpha/dist/locomotive-scroll.css">
+    
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- PRELOADER & LOADING ANIMATION -->
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">
+                <span class="logo-text">NEXA</span>
+            </div>
+            <div class="progress-container">
+                <div class="progress-bar"></div>
+            </div>
+            <p class="preloader-text">Welcome to Website Nexa</p>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main data-scroll-container>
+        <!-- NAVIGATION -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <span class="logo-icon">N</span>
+                    <span class="logo-text">NEXA</span>
+                </div>
+                
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+
+                <button class="hire-btn">Hire Me</button>
+            </div>
+        </nav>
+
+        <!-- HERO SECTION -->
+        <section id="home" class="hero" data-scroll-section>
+            <div class="hero-spline">
+                <iframe src='https://my.spline.design/orb-zwucCAVDbctacZw8I7b6qZ1M/' frameborder='0' width='100%' height='100%'></iframe>
+            </div>
+
+            <div class="hero-content">
+                <div class="glow-orb floating"></div>
+                
+                <h1 class="hero-title" data-scroll data-scroll-speed="2">
+                    Hi, I'm <span class="gradient-text">Nexa</span>
+                </h1>
+                <p class="hero-subtitle" data-scroll data-scroll-speed="1">
+                    Web Developer & Creative Designer
+                </p>
+                
+                <button class="cta-button" id="ctaButton">
+                    <span class="button-text">Hire Me</span>
+                    <span class="button-glow"></span>
+                </button>
+            </div>
+
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <span></span>
+                </div>
+                <p>Scroll to explore</p>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="about" data-scroll-section>
+            <div class="about-container">
+                <div class="about-image">
+                    <img src="roblox.png" alt="Profile" class="profile-img">
+                    <div class="image-glow"></div>
+                </div>
+
+                <div class="about-content">
+                    <h2 class="section-title">About Me</h2>
+                    <p class="about-text">
+                        Saya adalah web developer berpengalaman dengan passion untuk menciptakan digital experiences 
+                        yang immersive dan futuristik. Dengan expertise dalam teknologi modern seperti GSAP, Three.js, 
+                        dan framework JavaScript terkini, saya menghadirkan solusi yang tidak hanya fungsional tetapi 
+                        juga visually stunning.
+                    </p>
+
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <i class="ph-light ph-code"></i>
+                            <span>HTML/CSS</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="ph-light ph-brackets-curly"></i>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="ph-light ph-lightning"></i>
+                            <span>React</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="ph-light ph-sparkle"></i>
+                            <span>GSAP</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="ph-light ph-cube"></i>
+                            <span>3D Design</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="ph-light ph-palette"></i>
+                            <span>UI/UX</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="projects" data-scroll-section>
+            <h2 class="section-title">My Projects</h2>
+            
+            <div class="projects-scroll-container">
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="project-1.png" alt="Project 1">
+                            <div class="project-overlay">
+                                <h3>Project One</h3>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Modern E-Commerce Platform</h3>
+                            <p>Marketplace modern dengan integrasi payment gateway dan real-time inventory</p>
+                            <div class="tech-stack">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">MongoDB</span>
+                            </div>
+                            <a href="#" class="project-cta">
+                                View Project <i class="ph-light ph-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="project-2.png" alt="Project 2">
+                            <div class="project-overlay">
+                                <h3>Project Two</h3>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Interactive 3D Visualization</h3>
+                            <p>Platform visualisasi data 3D dengan animasi smooth menggunakan Three.js</p>
+                            <div class="tech-stack">
+                                <span class="tech-tag">Three.js</span>
+                                <span class="tech-tag">GSAP</span>
+                                <span class="tech-tag">WebGL</span>
+                            </div>
+                            <a href="#" class="project-cta">
+                                View Project <i class="ph-light ph-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="project-3.png" alt="Project 3">
+                            <div class="project-overlay">
+                                <h3>Project Three</h3>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>SaaS Dashboard Application</h3>
+                            <p>Dashboard analytics dengan real-time data visualization dan user management</p>
+                            <div class="tech-stack">
+                                <span class="tech-tag">Vue.js</span>
+                                <span class="tech-tag">Chart.js</span>
+                                <span class="tech-tag">Express</span>
+                            </div>
+                            <a href="#" class="project-cta">
+                                View Project <i class="ph-light ph-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="project-4.png" alt="Project 4">
+                            <div class="project-overlay">
+                                <h3>Project Four</h3>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>AI-Powered Chat Application</h3>
+                            <p>Aplikasi chat real-time dengan AI integration dan message encryption</p>
+                            <div class="tech-stack">
+                                <span class="tech-tag">Socket.io</span>
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">FastAPI</span>
+                            </div>
+                            <a href="#" class="project-cta">
+                                View Project <i class="ph-light ph-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project 5 -->
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="project-5.png" alt="Project 5">
+                            <div class="project-overlay">
+                                <h3>Project Five</h3>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Streaming Content Platform</h3>
+                            <p>Platform streaming dengan adaptive bitrate dan social features</p>
+                            <div class="tech-stack">
+                                <span class="tech-tag">Next.js</span>
+                                <span class="tech-tag">HLS</span>
+                                <span class="tech-tag">AWS</span>
+                            </div>
+                            <a href="#" class="project-cta">
+                                View Project <i class="ph-light ph-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project 6 -->
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="project-6.png" alt="Project 6">
+                            <div class="project-overlay">
+                                <h3>Project Six</h3>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Motion Design Studio</h3>
+                            <p>Studio tools untuk motion graphics dengan real-time preview dan collaboration</p>
+                            <div class="tech-stack">
+                                <span class="tech-tag">Canvas API</span>
+                                <span class="tech-tag">GSAP</span>
+                                <span class="tech-tag">Electron</span>
+                            </div>
+                            <a href="#" class="project-cta">
+                                View Project <i class="ph-light ph-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="contact" data-scroll-section>
+            <h2 class="section-title">Get In Touch</h2>
+            
+            <div class="contact-container">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                        <div class="input-glow"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                        <div class="input-glow"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="6" required></textarea>
+                        <div class="input-glow"></div>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        <span class="button-text">Send Message</span>
+                        <span class="button-glow"></span>
+                    </button>
+                </form>
+
+                <div class="contact-info">
+                    <h3>Connect With Me</h3>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-icon" title="GitHub">
+                            <i class="ph-light ph-github-logo"></i>
+                        </a>
+                        <a href="#" class="social-icon" title="LinkedIn">
+                            <i class="ph-light ph-linkedin-logo"></i>
+                        </a>
+                        <a href="#" class="social-icon" title="Twitter">
+                            <i class="ph-light ph-twitter-logo"></i>
+                        </a>
+                        <a href="#" class="social-icon" title="Email">
+                            <i class="ph-light ph-envelope"></i>
+                        </a>
+                    </div>
+
+                    <div class="contact-details">
+                        <p><strong>Email:</strong> panggihwahyucahyono62@gmail.com</p>
+                        <p><strong>Location:</strong> Ngawi, Indonesia</p>
+                        <p><strong>Available for:</strong> Roblox & Full-time</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer" data-scroll-section>
+            <div class="footer-content">
+                <p>&copy; 2025 Nexa. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+            <div class="footer-glow-particles"></div>
+        </footer>
+    </main>
+
+    <!-- SCRIPTS -->
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- Locomotive Scroll -->
+    <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@5.0.0-alpha/dist/locomotive-scroll.js"></script>
+
+    <!-- Main JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

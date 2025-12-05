@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexa Portfolio - File Index</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #0a0e27 0%, #050812 100%);
+            color: #e0e9ff;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        h1 {
+            color: #00d4ff;
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            text-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
+        }
+
+        .subtitle {
+            color: #7c3aed;
+            font-size: 1.1rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(0, 212, 255, 0.2);
+            border-radius: 12px;
+            padding: 2rem;
+            transition: all 0.3s;
+        }
+
+        .card:hover {
+            background: rgba(0, 212, 255, 0.1);
+            border-color: #00d4ff;
+            transform: translateY(-5px);
+            box-shadow: 0 0 20px rgba(0, 212, 255, 0.2);
+        }
+
+        .card-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .card h2 {
+            color: #00d4ff;
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .card p {
+            color: rgba(224, 233, 255, 0.7);
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+
+        .card-link {
+            display: inline-block;
+            color: #00d4ff;
+            text-decoration: none;
+            font-weight: 600;
+            border-bottom: 2px solid #00d4ff;
+            transition: all 0.3s;
+        }
+
+        .card-link:hover {
+            color: #7c3aed;
+            border-color: #7c3aed;
+        }
+
+        .section {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(0, 212, 255, 0.2);
+            border-radius: 12px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .section h3 {
+            color: #00d4ff;
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .file-list {
+            display: grid;
+            gap: 0.8rem;
+        }
+
+        .file-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 0.8rem;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 6px;
+            border-left: 3px solid #7c3aed;
+        }
+
+        .file-icon {
+            font-size: 1.5rem;
+        }
+
+        .file-info {
+            flex: 1;
+        }
+
+        .file-name {
+            color: #00d4ff;
+            font-weight: 600;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9rem;
+        }
+
+        .file-desc {
+            color: rgba(224, 233, 255, 0.6);
+            font-size: 0.85rem;
+            margin-top: 0.2rem;
+        }
+
+        .highlight {
+            background: rgba(0, 212, 255, 0.2);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 4px solid #00d4ff;
+            margin: 1rem 0;
+        }
+
+        .highlight strong {
+            color: #00d4ff;
+        }
+
+        footer {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(0, 212, 255, 0.2);
+            color: rgba(224, 233, 255, 0.6);
+            font-size: 0.9rem;
+        }
+
+        .status-badge {
+            display: inline-block;
+            padding: 0.3rem 0.6rem;
+            background: #7c3aed;
+            color: white;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-left: 0.5rem;
+        }
+
+        pre {
+            background: rgba(0, 0, 0, 0.5);
+            padding: 1.5rem;
+            border-radius: 8px;
+            overflow-x: auto;
+            font-size: 0.85rem;
+        }
+
+        code {
+            color: #00d4ff;
+            font-family: 'Courier New', monospace;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📑 Nexa Portfolio - Documentation Hub</h1>
+            <p class="subtitle">Panduan navigasi lengkap untuk semua file dan dokumentasi</p>
+        </header>
+
+        <!-- QUICK START CARDS -->
+        <div class="grid">
+            <div class="card">
+                <div class="card-icon">🚀</div>
+                <h2>Quick Start</h2>
+                <p>Panduan cepat untuk mulai dalam 2 menit. Cocok untuk yang ingin langsung testing.</p>
+                <a href="QUICKSTART.md" class="card-link">Baca QUICKSTART →</a>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">📚</div>
+                <h2>Full Documentation</h2>
+                <p>Dokumentasi lengkap tentang setup, fitur, teknologi, dan best practices.</p>
+                <a href="README.md" class="card-link">Baca README →</a>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🎨</div>
+                <h2>Customization Guide</h2>
+                <p>Panduan lengkap untuk mengubah warna, content, animasi, dan semua aspek design.</p>
+                <a href="CUSTOMIZATION.html" class="card-link">Baca CUSTOMIZATION →</a>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🚢</div>
+                <h2>Deployment</h2>
+                <p>Checklist dan panduan lengkap untuk production deployment dan launch website.</p>
+                <a href="DEPLOYMENT.html" class="card-link">Baca DEPLOYMENT →</a>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🌐</div>
+                <h2>Live Preview</h2>
+                <p>Lihat website live di browser. Pastikan XAMPP Apache sudah running.</p>
+                <a href="index.html" class="card-link">Buka Website →</a>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">✨</div>
+                <h2>Advanced Features</h2>
+                <p>Library JavaScript tambahan dengan animasi advanced untuk customization lebih.</p>
+                <a href="js/advanced-animations.js" class="card-link">Lihat Advanced Animations →</a>
+            </div>
+        </div>
+
+        <!-- PROJECT STRUCTURE -->
+        <div class="section">
+            <h3>📁 Project Structure</h3>
+            <pre><code>portofolio/
+├── index.html                    ← Main website (BUKA INI DI BROWSER)
+├── README.md                     ← Dokumentasi lengkap
+├── QUICKSTART.md                 ← Panduan cepat (2 menit)
+├── CUSTOMIZATION.html            ← Guide customization lengkap
+├── DEPLOYMENT.html               ← Deployment checklist
+├── package.json                  ← Project metadata
+│
+├── css/
+│   ├── style.css                ← Main styles (1300+ lines)
+│   └── advanced-animations.css   ← Optional advanced styles
+│
+├── js/
+│   ├── main.js                  ← GSAP + Locomotive Scroll
+│   └── advanced-animations.js   ← Optional advanced features
+│
+└── assets/
+    └── images/
+        ├── profile.jpg          ← Profile placeholder
+        └── project-1.jpg to 6   ← Project placeholder images</code></pre>
+        </div>
+
+        <!-- MAIN FILES -->
+        <div class="section">
+            <h3>📄 Main Files</h3>
+            <div class="file-list">
+                <div class="file-item">
+                    <div class="file-icon">📄</div>
+                    <div class="file-info">
+                        <div class="file-name">index.html</div>
+                        <div class="file-desc">File utama website. HTML structure lengkap dengan semua sections (Hero, About, Projects, Contact, Footer).</div>
+                    </div>
+                </div>
+
+                <div class="file-item">
+                    <div class="file-icon">🎨</div>
+                    <div class="file-info">
+                        <div class="file-name">css/style.css</div>
+                        <div class="file-desc">Main stylesheet (1300+ lines). Glassmorphic design, animations, responsive grid, CSS variables, dan semua styling.</div>
+                    </div>
+                </div>
+
+                <div class="file-item">
+                    <div class="file-icon">⚙️</div>
+                    <div class="file-info">
+                        <div class="file-name">js/main.js</div>
+                        <div class="file-desc">Main JavaScript (400+ lines). GSAP setup, Locomotive Scroll, preloader animation, scroll-based animations untuk setiap section.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- DOCUMENTATION FILES -->
+        <div class="section">
+            <h3>📖 Documentation Files</h3>
+            <div class="file-list">
+                <div class="file-item">
+                    <div class="file-icon">📋</div>
+                    <div class="file-info">
+                        <div class="file-name">README.md <span class="status-badge">START HERE</span></div>
+                        <div class="file-desc">Dokumentasi komprehensif - setup, instalasi, features, teknologi, troubleshooting, dan best practices.</div>
+                    </div>
+                </div>
+
+                <div class="file-item">
+                    <div class="file-icon">⚡</div>
+                    <div class="file-info">
+                        <div class="file-name">QUICKSTART.md <span class="status-badge">2 MENIT</span></div>
+                        <div class="file-desc">Panduan cepat untuk mulai testing. Cocok untuk mereka yang ingin langsung lihat hasilnya.</div>
+                    </div>
+                </div>
+
+                <div class="file-item">
+                    <div class="file-icon">🎨</div>
+                    <div class="file-info">
+                        <div class="file-name">CUSTOMIZATION.html</div>
+                        <div class="file-desc">Guide detail untuk customize colors, content, fonts, animasi, dan semua aspek website.</div>
+                    </div>
+                </div>
+
+                <div class="file-item">
+                    <div class="file-icon">🚀</div>
+                    <div class="file-info">
+                        <div class="file-name">DEPLOYMENT.html</div>
+                        <div class="file-desc">Checklist & panduan untuk production: optimization, SEO, security, deployment platforms.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- OPTIONAL FEATURES -->
+        <div class="section">
+            <h3>✨ Optional Advanced Features</h3>
+            <p style="margin-bottom: 1rem;">File ini untuk menambah animasi lebih advanced. Uncomment di main.js jika ingin menggunakan:</p>
+            <div class="file-list">
+                <div class="file-item">
+                    <div class="file-icon">✨</div>
+                    <div class="file-info">
+                        <div class="file-name">js/advanced-animations.js</div>
+                        <div class="file-desc">Library animasi tambahan - mouse tracking, custom cursor, text reveal, 3D rotation, magnetic buttons, dan banyak lagi.</div>
+                    </div>
+                </div>
+
+                <div class="file-item">
+                    <div class="file-icon">🎨</div>
+                    <div class="file-info">
+                        <div class="file-name">css/advanced-animations.css</div>
+                        <div class="file-desc">Styling untuk advanced animations. Include di HTML jika menggunakan advanced features.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- KEY FEATURES -->
+        <div class="section">
+            <h3>✨ Built-In Features</h3>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
+                <div style="padding: 1rem; background: rgba(0, 212, 255, 0.1); border-radius: 6px; border-left: 3px solid #00d4ff;">
+                    <strong style="color: #00d4ff;">🎬 Preloader</strong>
+                    <p style="font-size: 0.9rem; margin-top: 0.5rem;">Loading animation sinematik dengan progress bar</p>
+                </div>
+                <div style="padding: 1rem; background: rgba(0, 212, 255, 0.1); border-radius: 6px; border-left: 3px solid #00d4ff;">
+                    <strong style="color: #00d4ff;">🎨 Hero Section</strong>
+                    <p style="font-size: 0.9rem; margin-top: 0.5rem;">Spline 3D + headline animations</p>
+                </div>
+                <div style="padding: 1rem; background: rgba(0, 212, 255, 0.1); border-radius: 6px; border-left: 3px solid #00d4ff;">
+                    <strong style="color: #00d4ff;">🎯 Projects</strong>
+                    <p style="font-size: 0.9rem; margin-top: 0.5rem;">Glassmorphic cards dengan hover effects</p>
+                </div>
+                <div style="padding: 1rem; background: rgba(0, 212, 255, 0.1); border-radius: 6px; border-left: 3px solid #00d4ff;">
+                    <strong style="color: #00d4ff;">📱 Mobile Responsive</strong>
+                    <p style="font-size: 0.9rem; margin-top: 0.5rem;">Hamburger menu & fully responsive</p>
+                </div>
+                <div style="padding: 1rem; background: rgba(0, 212, 255, 0.1); border-radius: 6px; border-left: 3px solid #00d4ff;">
+                    <strong style="color: #00d4ff;">✨ Smooth Scrolling</strong>
+                    <p style="font-size: 0.9rem; margin-top: 0.5rem;">Locomotive Scroll + parallax</p>
+                </div>
+                <div style="padding: 1rem; background: rgba(0, 212, 255, 0.1); border-radius: 6px; border-left: 3px solid #00d4ff;">
+                    <strong style="color: #00d4ff;">🔥 GSAP Animations</strong>
+                    <p style="font-size: 0.9rem; margin-top: 0.5rem;">Advanced scroll-based animations</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- TECH STACK -->
+        <div class="section">
+            <h3>⚙️ Technology Stack</h3>
+            <ul style="margin-left: 2rem; line-height: 2;">
+                <li><strong>Frontend:</strong> HTML5, CSS3, Vanilla JavaScript</li>
+                <li><strong>Animations:</strong> GSAP 3.12+ (dengan ScrollTrigger plugin)</li>
+                <li><strong>Scrolling:</strong> Locomotive Scroll 5.0-alpha (smooth scroll + parallax)</li>
+                <li><strong>3D Graphics:</strong> Spline Design (embedded iframe)</li>
+                <li><strong>Icons:</strong> Phosphor Icons 2.0 (light style)</li>
+                <li><strong>Typography:</strong> Inter Font dari Google Fonts</li>
+                <li><strong>Design Pattern:</strong> Glassmorphism, Dark mode, Gradient effects</li>
+                <li><strong>Performance:</strong> 60fps optimized, mobile-first responsive</li>
+            </ul>
+        </div>
+
+        <!-- NEXT STEPS -->
+        <div class="section">
+            <h3>🎯 Getting Started Checklist</h3>
+            <ol style="margin-left: 2rem; line-height: 2.2;">
+                <li>
+                    ✅ <strong>Buka website:</strong> 
+                    <a href="index.html" style="color: #00d4ff;">http://localhost/portofolio</a>
+                    (XAMPP harus running)
+                </li>
+                <li>
+                    ✅ <strong>Test animasi:</strong> 
+                    Scroll, hover buttons, check preloader loading
+                </li>
+                <li>
+                    ✅ <strong>Baca QUICKSTART.md:</strong> 
+                    Panduan cepat untuk customization dasar
+                </li>
+                <li>
+                    ✅ <strong>Update konten:</strong> 
+                    Edit <code>index.html</code> - nama, bio, projects
+                </li>
+                <li>
+                    ✅ <strong>Ganti gambar:</strong> 
+                    Replace placeholders di <code>assets/images/</code>
+                </li>
+                <li>
+                    ✅ <strong>Customize design:</strong> 
+                    Edit colors & fonts di <code>css/style.css</code>
+                </li>
+                <li>
+                    ✅ <strong>Update links:</strong> 
+                    Email, social media, project links
+                </li>
+                <li>
+                    ✅ <strong>Deploy:</strong> 
+                    Follow DEPLOYMENT.html untuk production
+                </li>
+            </ol>
+        </div>
+
+        <!-- HELPFUL TIPS -->
+        <div class="highlight">
+            <strong>💡 Pro Tips untuk Development:</strong>
+            <ul style="margin-left: 1.5rem; margin-top: 0.8rem; line-height: 1.8;">
+                <li>✅ Semua dokumentasi dalam Bahasa Indonesia yang jelas</li>
+                <li>✅ Code fully commented untuk learning & customization</li>
+                <li>✅ CSS Variables untuk easy color/theme changes</li>
+                <li>✅ Mobile-first responsive design approach</li>
+                <li>✅ Performance optimized untuk 60fps smooth animations</li>
+                <li>✅ Zero dependencies - hanya HTML, CSS, JS + CDN libraries</li>
+                <li>✅ Easy to extend dengan advanced-animations.js</li>
+            </ul>
+        </div>
+
+        <footer>
+            <p>🎉 Nexa Portfolio v1.0 - Ready to Launch!</p>
+            <p style="margin-top: 1rem; font-size: 0.85rem;">
+                Created with ❤️ using GSAP, Locomotive Scroll, and Spline 3D
+            </p>
+            <p style="margin-top: 0.5rem; font-size: 0.85rem; color: rgba(224, 233, 255, 0.5);">
+                Last Updated: December 2025 | MIT License
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
